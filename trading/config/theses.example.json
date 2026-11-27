@@ -1,0 +1,6 @@
+{
+  "_note": "Placeholder for wiring tests. Real theses come from research/RESEARCH.md and need operator approval.",
+  "theses": [
+    {"symbol": "AAA", "allowed_direction": "long", "summary": "example", "invalidation": "example", "expires": "2026-12-31"}
+  ]
+}
