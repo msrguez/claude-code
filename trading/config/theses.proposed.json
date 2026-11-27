@@ -1,0 +1,22 @@
+{
+  "_status": "PROPOSED - NOT ACTIVE. Operator must review, re-pull figures from primary sources, then copy to config/theses.json.",
+  "_source": "research/RESEARCH.md (2026-11-27). All figures came from search summaries; no primary pages were opened.",
+  "theses": [
+    {"symbol": "ETHUSDT", "allowed_direction": "short",
+     "summary": "ETH below 200d EMA (~$2,225); fees weak vs issuance; spot ETF outflows; risk-off regime with Fed hike priced for Dec 9.",
+     "invalidation": "Daily close above 200d EMA (~$2,225) OR two consecutive weeks of net spot ETH ETF inflows.",
+     "expires": "2026-12-31"},
+    {"symbol": "HYPEUSDT", "allowed_direction": "neutral",
+     "summary": "~99% of fees to buybacks; OI halved from Sept peak; regulatory overhang. Observe only until revenue confirmed on DefiLlama.",
+     "invalidation": "30d revenue < ~$50M or buyback mechanism change.", "expires": "2026-12-31"},
+    {"symbol": "AAVEUSDT", "allowed_direction": "neutral",
+     "summary": "Buybacks paused since Apr 19; $0 holder revenue Nov. Long only if buybacks resume.",
+     "invalidation": "Holder revenue still $0 at end of Q1 2027 or TVL < ~$14B.", "expires": "2027-03-31"},
+    {"symbol": "SOLUSDT", "allowed_direction": "neutral",
+     "summary": "Alpenglow shipped (priced in); ETF inflows tiny; fee revenue down.",
+     "invalidation": "Spot SOL ETFs flip to sustained weekly outflows.", "expires": "2026-12-31"},
+    {"symbol": "ENAUSDT", "allowed_direction": "neutral",
+     "summary": "Short bias, but price data unverified; fee switch needs USDe > $7.5B (currently ~$4.9B). Avoid.",
+     "invalidation": "USDe 14d avg > ~$6B and rising.", "expires": "2026-12-31"}
+  ]
+}
